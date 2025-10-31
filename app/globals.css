@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+}
+
+html, body {
+  @apply bg-brand-dark text-white min-h-screen;
+}
+
+a {
+  @apply text-brand-red hover:underline;
+}
+
+.container-page {
+  @apply max-w-6xl mx-auto px-4;
+}
+
